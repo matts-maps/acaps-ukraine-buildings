@@ -1,36 +1,100 @@
 oblast,week_start,week_end,building_type,damaged_buildings
+Chernihivska,2026-11-23,2026-11-29,Industrial/Business/Enterprise facilities,2
+Chernihivska,2026-11-23,2026-11-29,Total,2
+Dnipropetrovska,2026-11-23,2026-11-29,"Education facility (school, etc.)",2
+Dnipropetrovska,2026-11-23,2026-11-29,Fuel depot,1
+Dnipropetrovska,2026-11-23,2026-11-29,Total,5
+Dnipropetrovska,2026-11-23,2026-11-29,Warehouse,2
+Kharkivska,2026-11-23,2026-11-29,Heating and water facility,1
+Kharkivska,2026-11-23,2026-11-29,Industrial/Business/Enterprise facilities,1
+Kharkivska,2026-11-23,2026-11-29,Total,2
+Kirovohradska,2026-11-23,2026-11-29,"Education facility (school, etc.)",1
+Kirovohradska,2026-11-23,2026-11-29,Heating and water facility,1
+Kirovohradska,2026-11-23,2026-11-29,Total,2
+Kyiv,2026-11-23,2026-11-29,Industrial/Business/Enterprise facilities,1
+Kyiv,2026-11-23,2026-11-29,Total,2
+Kyiv,2026-11-23,2026-11-29,Warehouse,1
+Kyivska,2026-11-23,2026-11-29,Energy Infrastructure (unknown type),2
+Kyivska,2026-11-23,2026-11-29,Total,2
+Rivnenska,2026-11-23,2026-11-29,Industrial/Business/Enterprise facilities,1
+Rivnenska,2026-11-23,2026-11-29,Total,1
+Sumska,2026-11-23,2026-11-29,"Health facility (hospital, health clinic)",1
+Sumska,2026-11-23,2026-11-29,Total,1
+Vinnytska,2026-11-23,2026-11-29,Industrial/Business/Enterprise facilities,1
+Vinnytska,2026-11-23,2026-11-29,Total,1
+Zhytomyrska,2026-11-23,2026-11-29,"Education facility (school, etc.)",3
+Zhytomyrska,2026-11-23,2026-11-29,Industrial/Business/Enterprise facilities,2
+Zhytomyrska,2026-11-23,2026-11-29,Total,5
 Autonomous Republic of Crimea,2026-11-16,2026-11-22,Bridge,1
 Autonomous Republic of Crimea,2026-11-16,2026-11-22,Total,1
+Cherkaska,2026-11-16,2026-11-22,Electricity supply system,1
 Cherkaska,2026-11-16,2026-11-22,Energy Infrastructure (unknown type),1
-Cherkaska,2026-11-16,2026-11-22,Total,1
+Cherkaska,2026-11-16,2026-11-22,Total,2
+Chernihivska,2026-11-16,2026-11-22,"Cultural facilities (museum, theater etc.)",1
+Chernihivska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,1
+Chernihivska,2026-11-16,2026-11-22,Total,3
+Chernihivska,2026-11-16,2026-11-22,Warehouse,1
 Chernivetska,2026-11-16,2026-11-22,Energy Infrastructure (unknown type),1
 Chernivetska,2026-11-16,2026-11-22,Total,1
-Dnipropetrovska,2026-11-16,2026-11-22,Agricultural facilities,2
-Dnipropetrovska,2026-11-16,2026-11-22,"Education facility (school, etc.)",2
+Dnipropetrovska,2026-11-16,2026-11-22,Agricultural facilities,5
+Dnipropetrovska,2026-11-16,2026-11-22,"Education facility (school, etc.)",3
+Dnipropetrovska,2026-11-16,2026-11-22,Energy Infrastructure (unknown type),1
 Dnipropetrovska,2026-11-16,2026-11-22,"Health facility (hospital, health clinic)",2
-Dnipropetrovska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,9
-Dnipropetrovska,2026-11-16,2026-11-22,Total,17
-Dnipropetrovska,2026-11-16,2026-11-22,Warehouse,2
+Dnipropetrovska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,17
+Dnipropetrovska,2026-11-16,2026-11-22,Total,34
+Dnipropetrovska,2026-11-16,2026-11-22,Warehouse,6
+Ivano-Frankivska,2026-11-16,2026-11-22,Energy Infrastructure (unknown type),1
+Ivano-Frankivska,2026-11-16,2026-11-22,Total,1
 Kharkivska,2026-11-16,2026-11-22,"Education facility (school, etc.)",2
 Kharkivska,2026-11-16,2026-11-22,Electricity supply system,1
-Kharkivska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,1
-Kharkivska,2026-11-16,2026-11-22,Total,7
+Kharkivska,2026-11-16,2026-11-22,"Health facility (hospital, health clinic)",1
+Kharkivska,2026-11-16,2026-11-22,Heating and water facility,1
+Kharkivska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,12
+Kharkivska,2026-11-16,2026-11-22,Road / Highway,1
+Kharkivska,2026-11-16,2026-11-22,Total,21
 Kharkivska,2026-11-16,2026-11-22,Warehouse,3
 Khersonska,2026-11-16,2026-11-22,"Cultural facilities (museum, theater etc.)",1
 Khersonska,2026-11-16,2026-11-22,Total,1
 Kirovohradska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,1
 Kirovohradska,2026-11-16,2026-11-22,Total,1
+Kyiv,2026-11-16,2026-11-22,Bridge,2
+Kyiv,2026-11-16,2026-11-22,"Cultural facilities (museum, theater etc.)",1
+Kyiv,2026-11-16,2026-11-22,Government facilities,3
+Kyiv,2026-11-16,2026-11-22,"Health facility (hospital, health clinic)",1
 Kyiv,2026-11-16,2026-11-22,Heating and water facility,2
-Kyiv,2026-11-16,2026-11-22,Total,2
+Kyiv,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,4
+Kyiv,2026-11-16,2026-11-22,Religious facilities,1
+Kyiv,2026-11-16,2026-11-22,Total,15
+Kyiv,2026-11-16,2026-11-22,Water supply system,1
 Kyivska,2026-11-16,2026-11-22,"Cultural facilities (museum, theater etc.)",1
 Kyivska,2026-11-16,2026-11-22,Energy Infrastructure (unknown type),2
-Kyivska,2026-11-16,2026-11-22,Total,4
-Kyivska,2026-11-16,2026-11-22,Warehouse,1
+Kyivska,2026-11-16,2026-11-22,Total,5
+Kyivska,2026-11-16,2026-11-22,Warehouse,2
+Lvivska,2026-11-16,2026-11-22,Energy Infrastructure (unknown type),1
+Lvivska,2026-11-16,2026-11-22,Railway,1
+Lvivska,2026-11-16,2026-11-22,Total,2
+Mykolaivska,2026-11-16,2026-11-22,Total,2
+Mykolaivska,2026-11-16,2026-11-22,Warehouse,2
+Odeska,2026-11-16,2026-11-22,"Education facility (school, etc.)",1
+Odeska,2026-11-16,2026-11-22,Government facilities,1
+Odeska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,3
+Odeska,2026-11-16,2026-11-22,Total,5
+Poltavska,2026-11-16,2026-11-22,Electricity supply system,1
+Poltavska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,1
+Poltavska,2026-11-16,2026-11-22,Total,2
+Sumska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,1
+Sumska,2026-11-16,2026-11-22,Total,2
+Sumska,2026-11-16,2026-11-22,Warehouse,1
+Vinnytska,2026-11-16,2026-11-22,"Education facility (school, etc.)",1
+Vinnytska,2026-11-16,2026-11-22,Energy Infrastructure (unknown type),1
 Vinnytska,2026-11-16,2026-11-22,Government facilities,1
-Vinnytska,2026-11-16,2026-11-22,Total,1
-Zaporizka,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,1
-Zaporizka,2026-11-16,2026-11-22,Total,2
+Vinnytska,2026-11-16,2026-11-22,Total,3
+Zaporizka,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,4
+Zaporizka,2026-11-16,2026-11-22,Total,5
 Zaporizka,2026-11-16,2026-11-22,Warehouse,1
+Zhytomyrska,2026-11-16,2026-11-22,Industrial/Business/Enterprise facilities,1
+Zhytomyrska,2026-11-16,2026-11-22,Railway,1
+Zhytomyrska,2026-11-16,2026-11-22,Total,2
 Cherkaska,2026-11-09,2026-11-15,Government facilities,1
 Cherkaska,2026-11-09,2026-11-15,Total,1
 Chernihivska,2026-11-09,2026-11-15,Fuel depot,1
