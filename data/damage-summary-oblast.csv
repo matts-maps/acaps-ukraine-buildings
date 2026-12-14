@@ -1,4 +1,73 @@
 oblast,week_start,week_end,building_type,damaged_buildings
+Chernihivska,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
+Chernihivska,2026-12-07,2026-12-13,Total,1
+Dnipropetrovska,2026-12-07,2026-12-13,Energy Infrastructure (unknown type),1
+Dnipropetrovska,2026-12-07,2026-12-13,Fuel depot,1
+Dnipropetrovska,2026-12-07,2026-12-13,Gas supply system,1
+Dnipropetrovska,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,5
+Dnipropetrovska,2026-12-07,2026-12-13,Total,8
+Kharkivska,2026-12-07,2026-12-13,Government facilities,1
+Kharkivska,2026-12-07,2026-12-13,Total,1
+Kyivska,2026-12-07,2026-12-13,"Education facility (school, etc.)",1
+Kyivska,2026-12-07,2026-12-13,"Health facility (hospital, health clinic)",1
+Kyivska,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,2
+Kyivska,2026-12-07,2026-12-13,Total,4
+Cherkaska,2026-11-30,2026-12-06,Bridge,1
+Cherkaska,2026-11-30,2026-12-06,"Education facility (school, etc.)",1
+Cherkaska,2026-11-30,2026-12-06,Electricity supply system,2
+Cherkaska,2026-11-30,2026-12-06,"Health facility (hospital, health clinic)",1
+Cherkaska,2026-11-30,2026-12-06,Total,5
+Chernihivska,2026-11-30,2026-12-06,"Health facility (hospital, health clinic)",1
+Chernihivska,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,3
+Chernihivska,2026-11-30,2026-12-06,Total,5
+Chernihivska,2026-11-30,2026-12-06,Warehouse,1
+Dnipropetrovska,2026-11-30,2026-12-06,Agricultural facilities,1
+Dnipropetrovska,2026-11-30,2026-12-06,Energy Infrastructure (unknown type),1
+Dnipropetrovska,2026-11-30,2026-12-06,Government facilities,1
+Dnipropetrovska,2026-11-30,2026-12-06,"Health facility (hospital, health clinic)",2
+Dnipropetrovska,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,5
+Dnipropetrovska,2026-11-30,2026-12-06,Religious facilities,1
+Dnipropetrovska,2026-11-30,2026-12-06,Total,13
+Dnipropetrovska,2026-11-30,2026-12-06,Warehouse,2
+Donetska,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,1
+Donetska,2026-11-30,2026-12-06,Total,1
+Kharkivska,2026-11-30,2026-12-06,"Education facility (school, etc.)",3
+Kharkivska,2026-11-30,2026-12-06,Electricity supply system,1
+Kharkivska,2026-11-30,2026-12-06,"Health facility (hospital, health clinic)",1
+Kharkivska,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,2
+Kharkivska,2026-11-30,2026-12-06,Road / Highway,1
+Kharkivska,2026-11-30,2026-12-06,Telecommunications,1
+Kharkivska,2026-11-30,2026-12-06,Total,9
+Kirovohradska,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,2
+Kirovohradska,2026-11-30,2026-12-06,Total,2
+Kyiv,2026-11-30,2026-12-06,"Cultural facilities (museum, theater etc.)",2
+Kyiv,2026-11-30,2026-12-06,"Education facility (school, etc.)",1
+Kyiv,2026-11-30,2026-12-06,Government facilities,2
+Kyiv,2026-11-30,2026-12-06,"Health facility (hospital, health clinic)",2
+Kyiv,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,1
+Kyiv,2026-11-30,2026-12-06,Total,9
+Kyiv,2026-11-30,2026-12-06,Warehouse,1
+Kyivska,2026-11-30,2026-12-06,Total,1
+Kyivska,2026-11-30,2026-12-06,Warehouse,1
+Lvivska,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,1
+Lvivska,2026-11-30,2026-12-06,Total,1
+Mykolaivska,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,1
+Mykolaivska,2026-11-30,2026-12-06,Total,1
+Odeska,2026-11-30,2026-12-06,"Health facility (hospital, health clinic)",1
+Odeska,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,1
+Odeska,2026-11-30,2026-12-06,Total,5
+Odeska,2026-11-30,2026-12-06,Warehouse,3
+Poltavska,2026-11-30,2026-12-06,Electricity supply system,1
+Poltavska,2026-11-30,2026-12-06,Fuel depot,1
+Poltavska,2026-11-30,2026-12-06,Total,2
+Sumska,2026-11-30,2026-12-06,"Education facility (school, etc.)",2
+Sumska,2026-11-30,2026-12-06,Electricity supply system,1
+Sumska,2026-11-30,2026-12-06,Government facilities,1
+Sumska,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,2
+Sumska,2026-11-30,2026-12-06,Total,6
+Zaporizka,2026-11-30,2026-12-06,"Health facility (hospital, health clinic)",1
+Zaporizka,2026-11-30,2026-12-06,Industrial/Business/Enterprise facilities,1
+Zaporizka,2026-11-30,2026-12-06,Total,2
 Cherkaska,2026-11-23,2026-11-29,Government facilities,1
 Cherkaska,2026-11-23,2026-11-29,Total,1
 Chernihivska,2026-11-23,2026-11-29,"Health facility (hospital, health clinic)",2
