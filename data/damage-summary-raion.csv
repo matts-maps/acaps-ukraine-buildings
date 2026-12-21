@@ -1,24 +1,108 @@
 rayon,week_start,week_end,building_type,damaged_buildings
+Chernivetskyi,2026-12-14,2026-12-20,Industrial/Business/Enterprise facilities,1
+Chernivetskyi,2026-12-14,2026-12-20,Total,1
+Dniprovskyi,2026-12-14,2026-12-20,"Education facility (school, etc.)",2
+Dniprovskyi,2026-12-14,2026-12-20,Energy Infrastructure (unknown type),1
+Dniprovskyi,2026-12-14,2026-12-20,Industrial/Business/Enterprise facilities,1
+Dniprovskyi,2026-12-14,2026-12-20,Total,4
+Kamianskyi,2026-12-14,2026-12-20,Industrial/Business/Enterprise facilities,1
+Kamianskyi,2026-12-14,2026-12-20,Total,1
+Koriukivskyi,2026-12-14,2026-12-20,Industrial/Business/Enterprise facilities,1
+Koriukivskyi,2026-12-14,2026-12-20,Total,1
+Kremenchutskyi,2026-12-14,2026-12-20,Government facilities,1
+Kremenchutskyi,2026-12-14,2026-12-20,Railway,1
+Kremenchutskyi,2026-12-14,2026-12-20,Total,2
+Mykolaivskyi,2026-12-14,2026-12-20,"Education facility (school, etc.)",1
+Mykolaivskyi,2026-12-14,2026-12-20,Industrial/Business/Enterprise facilities,1
+Mykolaivskyi,2026-12-14,2026-12-20,Total,2
+Nikopolskyi,2026-12-14,2026-12-20,Energy Infrastructure (unknown type),2
+Nikopolskyi,2026-12-14,2026-12-20,Total,2
+Nizhynskyi,2026-12-14,2026-12-20,Government facilities,1
+Nizhynskyi,2026-12-14,2026-12-20,Telecommunications,2
+Nizhynskyi,2026-12-14,2026-12-20,Total,3
+Novhorod-Siverskyi,2026-12-14,2026-12-20,Industrial/Business/Enterprise facilities,1
+Novhorod-Siverskyi,2026-12-14,2026-12-20,Total,1
+Novomoskovskyi,2026-12-14,2026-12-20,Agricultural facilities,1
+Novomoskovskyi,2026-12-14,2026-12-20,Energy Infrastructure (unknown type),1
+Novomoskovskyi,2026-12-14,2026-12-20,Total,2
+Synelnykivskyi,2026-12-14,2026-12-20,Railway,1
+Synelnykivskyi,2026-12-14,2026-12-20,Total,1
+Umanskyi,2026-12-14,2026-12-20,Electricity supply system,1
+Umanskyi,2026-12-14,2026-12-20,Total,1
+Zaporizkyi,2026-12-14,2026-12-20,"Education facility (school, etc.)",1
+Zaporizkyi,2026-12-14,2026-12-20,Government facilities,1
+Zaporizkyi,2026-12-14,2026-12-20,Total,2
 Bilotserkivskyi,2026-12-07,2026-12-13,"Education facility (school, etc.)",1
 Bilotserkivskyi,2026-12-07,2026-12-13,"Health facility (hospital, health clinic)",1
 Bilotserkivskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,2
 Bilotserkivskyi,2026-12-07,2026-12-13,Total,4
-Dniprovskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
-Dniprovskyi,2026-12-07,2026-12-13,Total,1
+Chernihivskyi,2026-12-07,2026-12-13,"Cultural facilities (museum, theater etc.)",1
+Chernihivskyi,2026-12-07,2026-12-13,"Education facility (school, etc.)",3
+Chernihivskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,2
+Chernihivskyi,2026-12-07,2026-12-13,Total,6
+Chernivetskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
+Chernivetskyi,2026-12-07,2026-12-13,Total,1
+Dniprovskyi,2026-12-07,2026-12-13,Agricultural facilities,1
+Dniprovskyi,2026-12-07,2026-12-13,Bridge,1
+Dniprovskyi,2026-12-07,2026-12-13,"Cultural facilities (museum, theater etc.)",1
+Dniprovskyi,2026-12-07,2026-12-13,"Education facility (school, etc.)",4
+Dniprovskyi,2026-12-07,2026-12-13,Electricity supply system,2
+Dniprovskyi,2026-12-07,2026-12-13,Energy Infrastructure (unknown type),1
+Dniprovskyi,2026-12-07,2026-12-13,Government facilities,2
+Dniprovskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,6
+Dniprovskyi,2026-12-07,2026-12-13,Total,18
 Kamianskyi,2026-12-07,2026-12-13,Gas supply system,1
 Kamianskyi,2026-12-07,2026-12-13,Total,1
 Kharkivskyi,2026-12-07,2026-12-13,Government facilities,1
-Kharkivskyi,2026-12-07,2026-12-13,Total,1
+Kharkivskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
+Kharkivskyi,2026-12-07,2026-12-13,Total,2
+Koriukivskyi,2026-12-07,2026-12-13,Government facilities,1
 Koriukivskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
-Koriukivskyi,2026-12-07,2026-12-13,Total,1
-Kryvorizkyi,2026-12-07,2026-12-13,Energy Infrastructure (unknown type),1
+Koriukivskyi,2026-12-07,2026-12-13,Total,2
+Kovelskyi,2026-12-07,2026-12-13,"Education facility (school, etc.)",1
+Kovelskyi,2026-12-07,2026-12-13,Fuel depot,1
+Kovelskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,3
+Kovelskyi,2026-12-07,2026-12-13,Total,5
+Kramatorskyi,2026-12-07,2026-12-13,Total,1
+Kramatorskyi,2026-12-07,2026-12-13,Warehouse,1
+Kropyvnytskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
+Kropyvnytskyi,2026-12-07,2026-12-13,Total,1
+Kryvorizkyi,2026-12-07,2026-12-13,"Cultural facilities (museum, theater etc.)",1
+Kryvorizkyi,2026-12-07,2026-12-13,"Education facility (school, etc.)",1
+Kryvorizkyi,2026-12-07,2026-12-13,Energy Infrastructure (unknown type),3
 Kryvorizkyi,2026-12-07,2026-12-13,Fuel depot,1
-Kryvorizkyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,2
-Kryvorizkyi,2026-12-07,2026-12-13,Total,4
-Nikopolskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
-Nikopolskyi,2026-12-07,2026-12-13,Total,1
+Kryvorizkyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,4
+Kryvorizkyi,2026-12-07,2026-12-13,Total,10
+Kyiv,2026-12-07,2026-12-13,"Education facility (school, etc.)",1
+Kyiv,2026-12-07,2026-12-13,Other,1
+Kyiv,2026-12-07,2026-12-13,Total,2
+Nikopolskyi,2026-12-07,2026-12-13,Energy Infrastructure (unknown type),1
+Nikopolskyi,2026-12-07,2026-12-13,Fuel depot,1
+Nikopolskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,8
+Nikopolskyi,2026-12-07,2026-12-13,Total,10
+Novomoskovskyi,2026-12-07,2026-12-13,Total,1
+Novomoskovskyi,2026-12-07,2026-12-13,Warehouse,1
+Obukhivskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
+Obukhivskyi,2026-12-07,2026-12-13,Total,1
+Pavlohradskyi,2026-12-07,2026-12-13,Gas supply system,1
 Pavlohradskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
-Pavlohradskyi,2026-12-07,2026-12-13,Total,1
+Pavlohradskyi,2026-12-07,2026-12-13,Total,2
+Poltavskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
+Poltavskyi,2026-12-07,2026-12-13,Total,1
+Romenskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,2
+Romenskyi,2026-12-07,2026-12-13,Total,2
+Synelnykivskyi,2026-12-07,2026-12-13,Government facilities,2
+Synelnykivskyi,2026-12-07,2026-12-13,Total,2
+Ternopilskyi,2026-12-07,2026-12-13,Total,1
+Ternopilskyi,2026-12-07,2026-12-13,Warehouse,1
+Zaporizkyi,2026-12-07,2026-12-13,"Education facility (school, etc.)",1
+Zaporizkyi,2026-12-07,2026-12-13,Electricity supply system,1
+Zaporizkyi,2026-12-07,2026-12-13,Gas supply system,1
+Zaporizkyi,2026-12-07,2026-12-13,"Health facility (hospital, health clinic)",2
+Zaporizkyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
+Zaporizkyi,2026-12-07,2026-12-13,Total,6
+Zolotoniskyi,2026-12-07,2026-12-13,Industrial/Business/Enterprise facilities,1
+Zolotoniskyi,2026-12-07,2026-12-13,Total,1
 Bohodukhivskyi,2026-11-30,2026-12-06,"Education facility (school, etc.)",1
 Bohodukhivskyi,2026-11-30,2026-12-06,"Health facility (hospital, health clinic)",1
 Bohodukhivskyi,2026-11-30,2026-12-06,Total,2
